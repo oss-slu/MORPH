@@ -32,11 +32,10 @@ A modular open-source robotic programming hub.
 
 General development prerequisites:
 
-- Node.js 18+ or latest LTS
-- `pnpm`
+- For the website, use Node.js 24 LTS and pnpm 10. The website uses pnpm 10 settings to allow the esbuild installation script.
 
 ```bash
-npm i -g pnpm
+npm install --global pnpm@10
 ```
 
 - Python 3.11+ recommended
