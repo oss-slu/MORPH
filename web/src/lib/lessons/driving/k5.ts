@@ -101,7 +101,7 @@ export const k5OnYourOwnTask: LessonTaskContent = {
         },
     ],
     leftNav: {
-        href: "/hub/lesson/driving/k-5/try-it-out",
+        href: "/hub/lesson/driving/k-5/what-you-should-notice",
         label: "← Back",
     },
     rightNav: {
