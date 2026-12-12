@@ -78,7 +78,7 @@ export class FoxgloveClient {
 	onStatus?: (status: StatusMessage) => void;
 	onChannelsChanged?: (topics: string[]) => void;
 	topicCallbacks: Map<InTopic, Callback<InTopic>[]>;
-	outTopicToChannelId: Map<OutTopic, number>;s
+	outTopicToChannelId: Map<OutTopic, number>;
 	private clientChannelIdCounter = 0;
 
 	constructor(host: string) {
